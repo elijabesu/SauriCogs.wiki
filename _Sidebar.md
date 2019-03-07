@@ -1,4 +1,4 @@
-[![](https://img.shields.io/badge/RedV3-SauriCogs-ffb8d7.svg?style=popout-square&logo=python&logoColor=ffb8d7)](https://github.com/elijabesu/SauriCogs/wiki/Home)
+[![](https://img.shields.io/badge/SauriCogs-by_elijabesu-ffb8d7.svg?style=popout-square&logo=python&logoColor=ffb8d7)](https://github.com/elijabesu/SauriCogs/wiki/Home)
 
 ### **Guides:**
   * [Application](https://github.com/elijabesu/SauriCogs/wiki/Application)
