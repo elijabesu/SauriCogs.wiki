@@ -16,10 +16,10 @@ Type `[p]cog install SauriCogs <cog>` to install your desired cog.
 
 | Name | Status | Description | 
 | --- | --- | --- | 
-| application | alpha | A simple application cog with a 'Staff Applicant' role. **Use `[p]applysetup` first.** | 
-| economyraffle | alpha | A simple cog that gives a pre-specified amount of credits to a randomly picked user. **Use `[p]economysetup` first.** I suggest using it along with [scheduler](https://github.com/mikeshardmind/SinbadCogs). | 
-| forwarding | beta | Forward messages to the bot owner, incl. pictures (max one per message). You can also DM someone as the bot with `[p]pm <user_ID> <message>`. |
-| lock | alpha | Lock `@everyone` from sending messages. **Use `[p]locksetup` first.** |
-| mentionable | beta | Makes unmentionable roles mentionable. |
-| pick | beta | Pick a random user or a user with a specified role. For the latter, use `[p]pickrole <role>` first. **Output is user ID.** I suggest using it along with [nestedcommands](https://github.com/tmercswims/tmerc-cogs) and [scheduler](https://github.com/mikeshardmind/SinbadCogs). |
-| suggestion | beta | A simple suggestion box. **Use `[p]suggestsetup` first.** Only admins can approve or reject suggestions. |
+| [application](https://github.com/elijabesu/SauriCogs/wiki/Application) | alpha | A simple application cog with a 'Staff Applicant' role. **Use `[p]applysetup` first.** | 
+| [economyraffle](https://github.com/elijabesu/SauriCogs/wiki/Economy-Raffle) | alpha | A simple cog that gives a pre-specified amount of credits to a randomly picked user. **Use `[p]economysetup` first.** I suggest using it along with [scheduler](https://github.com/mikeshardmind/SinbadCogs). | 
+| [forwarding](https://github.com/elijabesu/SauriCogs/wiki/Forwarding) | beta | Forward messages to the bot owner, incl. pictures (max one per message). You can also DM someone as the bot with `[p]pm <user_ID> <message>`. |
+| [lock](https://github.com/elijabesu/SauriCogs/wiki/Lock) | alpha | Lock `@everyone` from sending messages. **Use `[p]locksetup` first.** |
+| [mentionable](https://github.com/elijabesu/SauriCogs/wiki/Mentionable) | beta | Makes unmentionable roles mentionable. |
+| [pick](https://github.com/elijabesu/SauriCogs/wiki/Pick) | beta | Pick a random user or a user with a specified role. For the latter, use `[p]pickrole <role>` first. **Output is user ID.** I suggest using it along with [nestedcommands](https://github.com/tmercswims/tmerc-cogs) and [scheduler](https://github.com/mikeshardmind/SinbadCogs). |
+| [suggestion](https://github.com/elijabesu/SauriCogs/wiki/Suggestion) | beta | A simple suggestion box. **Use `[p]suggestsetup` first.** Only admins can approve or reject suggestions. |
