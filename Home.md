@@ -26,6 +26,7 @@ It will break your entire server if you use it incorrently and I do not take any
 
 | Name | Status | Description | 
 | --- | --- | --- | 
+| [advancedlock](https://github.com/elijabesu/SauriCogs/wiki/Advanced-Lock) | disabled | An advanced version of Lock. You're required to read the wiki page as I do not take any responsibility in it breaking your server. | 
 | [application](https://github.com/elijabesu/SauriCogs/wiki/Application) | alpha | A simple application cog with a 'Staff Applicant' role. **Use `[p]applysetup` first.** | 
 | [economyraffle](https://github.com/elijabesu/SauriCogs/wiki/Economy-Raffle) | alpha | A simple cog that gives a pre-specified amount of credits to a randomly picked user. **Use `[p]economysetup` first.** I suggest using it along with [scheduler](https://github.com/mikeshardmind/SinbadCogs). | 
 | [forwarding](https://github.com/elijabesu/SauriCogs/wiki/Forwarding) | beta | Forward messages to the bot owner, incl. pictures (max one per message). You can also DM someone as the bot with `[p]pm <user_ID> <message>`. |
