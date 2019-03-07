@@ -2,3 +2,4 @@
     * [Application](https://github.com/elijabesu/SauriCogs/wiki/Application)
     * [Suggestion](https://github.com/elijabesu/SauriCogs/wiki/Suggestion)
     * [Lock (tba)](https://github.com/elijabesu/SauriCogs/wiki/Lock)
+    * [Advanced Lock (tba)](https://github.com/elijabesu/SauriCogs/wiki/Advanced-Lock)
