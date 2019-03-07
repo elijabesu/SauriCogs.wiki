@@ -1,5 +1,7 @@
 SauriCogs are cogs made by me for [Red Discord Bot (V3)](https://github.com/Cog-Creators/Red-DiscordBot/).
 
+[![](https://img.shields.io/badge/SauriCogs-by_elijabesu-ffb8d7.svg?style=popout-square&logo=python&logoColor=ffb8d7)](https://github.com/elijabesu/SauriCogs/wiki/Home)
+
 <h2>Contact me</h2>
 
 If you have any inquiries, ping me (Ellie~♡#0001) in the [Red - Cog Support](https://discord.gg/GET4DVk) server and I will try to help.
@@ -13,6 +15,10 @@ Type `[p]repo add SauriCogs https://github.com/elijabesu/SauriCogs/` to add the 
 Type `[p]cog install SauriCogs <cog>` to install your desired cog.
 
 <h2>Cogs</h2>
+
+Click on the cog names to get to my wiki page and learn about them.
+
+***I highly suggest reading through the guides as some cogs may be a bit complicated*** *(yes, I'm talking about Advanced Lock because not even I understand that shit)****!***
 
 | Name | Status | Description | 
 | --- | --- | --- | 
