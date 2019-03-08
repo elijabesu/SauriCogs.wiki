@@ -8,6 +8,8 @@ Absolutely the same as [Lock](https://github.com/elijabesu/SauriCogs/wiki/Lock) 
 
 Run `[p]setlock` which will give you a menu of subcommands. You may not have to use them all (and some will not even let you), that's why you should start with running `[p]setlock setup`. The bot will then ask you a few basic questions (depending on your answers, it could be two, it could be more). 
 
+Once you are done and content with your settings, use `[p]setlock toggle` to enable/disable the cog.
+
 <h3>Ignored channels</h3>
 
 Same as with [Lock](https://github.com/elijabesu/SauriCogs/wiki/Lock), you may add channels into an ignored list by running `[p]setlock ignore <channel>` and remove them by running `[p]setlock unignore <channel>`. This will ensure that during server (un)lockdown, these channels will be kept the same without any change. Use this for channels like announcements.
