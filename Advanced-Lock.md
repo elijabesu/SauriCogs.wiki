@@ -60,6 +60,14 @@ You can remove the channels' permissions with `[p]setlock remove <channel>`.
 
 You can display your settings by running `[p]setlock settings`. This will fetch all settings for the current server.  
 
+<h4>Settings after initial setup:</h4>
+
+![initial](https://i.imgur.com/X2AyNnn.png)
+
+<h4>Settings after fully setting everything:</h4>
+
+![advancedlock](https://i.imgur.com/nEFU0qq.png)
+
 <h3>Settings reset</h3>
 
 You may reset all settings to their default value by running `[p]setlock reset`. This needs your confirmation, as **this action cannot be undone** and you will have to go through the entire setup all over again!
