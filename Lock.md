@@ -22,7 +22,7 @@ If you DO use roles to access certain channels, your channel permissions need to
 
 Firstly, `@everyone`'s permissions should be set like this:
 
-![everyone](https://i.imgur.com/mm01tmZ.jpg)
+![everyone](https://i.imgur.com/fOeCA9n.jpg)
 
 Secondly, the role(s)'s permissions should be set like this:
 
