@@ -62,7 +62,7 @@ You can display your settings by running `[p]setlock settings`. This will fetch 
 
 <h3>Settings reset</h3>
 
-You may reset all settings to their default value by running `[p]setlock reset`. This needs your confirmation, as **this actions cannot be undone** and you will have to go through the entire setup all over again!
+You may reset all settings to their default value by running `[p]setlock reset`. This needs your confirmation, as **this action cannot be undone** and you will have to go through the entire setup all over again!
 
 <h2>Usage</h2>
 
