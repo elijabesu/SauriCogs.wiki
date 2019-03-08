@@ -1,0 +1,1 @@
+[![](https://img.shields.io/badge/SauriCogs-by_elijabesu-ffb8d7.svg?style=popout-square&logo=python&logoColor=ffb8d7)](https://github.com/elijabesu/SauriCogs/wiki/Home)
