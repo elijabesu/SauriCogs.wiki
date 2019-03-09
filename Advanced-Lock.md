@@ -28,25 +28,23 @@ Q4: *Would you like to add default value for when a channel isn't specified? (ye
 
 Q5: *What are the default roles that can access your channels? (Must be **comma separated**)*
 
-Q6: *Okay, `{0}lock` will give an error and will not lock a channel if the channel hasn't been added.*
+Q6: *What is your Moderator role?*
 
-Q7: *What is your Moderator role?*
-
-|ID|Q1|Q2|Q3|Q4|Q5|Q6|Q7|
-|---|---|---|---|---|---|---|---|
-|1|no|doesn't ask|doesn't ask|doesn't ask|doesn't ask|doesn't ask|Mod role|
-|2|yes|no|Role1, Role2|doesn't ask|doesn't ask|doesn't ask|Mod role|
-|3|yes|yes|doesn't ask|no|doesn't ask|doesn't ask|Mod role|
-|4|yes|yes|doesn't ask|yes|Role1, Role2|doesn't ask|Mod role|
+|ID|Q1|Q2|Q3|Q4|Q5|Q6|
+|---|---|---|---|---|---|---|
+|1|no|doesn't ask|doesn't ask|doesn't ask|doesn't ask|Mod role|
+|2|yes|no|Role1, Role2|doesn't ask|doesn't ask|Mod role|
+|3|yes|yes|doesn't ask|no|doesn't ask|Mod role|
+|4|yes|yes|doesn't ask|yes|Role1, Role2|Mod role|
 
 These answers will result in the following settings:
 
-|ID|everyone|special|roles|default|default roles|channels|moderator|
-|---|---|---|---|---|---|---|---|
-|1|TRUE|FALSE|NULL|FALSE|NULL|{}|Mod role|
-|2|FALSE|FALSE|Role1, Role2|FALSE|NULL|{}|Mod role|
-|3|FALSE|TRUE|NULL|FALSE|NULL|is needed|Mod role|
-|4|FALSE|TRUE|NULL|TRUE|Role1, Role2|is needed|Mod role|
+|ID|everyone|special|roles|default|default roles|moderator|
+|---|---|---|---|---|---|---|
+|1|TRUE|FALSE|NULL|FALSE|NULL|Mod role|
+|2|FALSE|FALSE|Role1, Role2|FALSE|NULL|Mod role|
+|3|FALSE|TRUE|NULL|FALSE|NULL|Mod role|
+|4|FALSE|TRUE|NULL|TRUE|Role1, Role2|Mod role|
 
 <h3>Special channels</h3>
 
@@ -84,6 +82,6 @@ If they wish to lock the entire server, they may use `[p]lockserver`. This will 
 
 ***This cog can be extremely dangerous if setup/used incorrectly.*** Use at your own risk because I wrote out everything and if it still manages to break your server, I take no responsibility in it. 
 
-*I fully support this cog as it's a masterpiece that I am very proud of.* However, it gives your Admins a LOT of power, so use it very wisely.
+*I fully support this cog as it's a masterpiece that I am very proud of.* However, it gives your Mods a LOT of power, so use it very wisely.
 
 I tried to put in as many checks as I could, so it *should not* allow you something that would break it (if setup correctly) - it has a LOT of 'Uh oh's. However, I'm still a human and this is my biggest project so far, so it can have some flaws. It's pretty hard to properly test all possible scenarios, so yeah. Definitely open an issue if you find something that could be handled better.
