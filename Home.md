@@ -4,8 +4,7 @@ SauriCogs are cogs made by me for [Red Discord Bot (V3)](https://github.com/Cog-
 
 <h2>Contact me</h2>
 
-If you have any inquiries, ping me (Ellie~♡#0001) in the [Red - Cog Support](https://discord.gg/GET4DVk) server and I will try to help.
-
+<p><g class="gr_ gr_4 gr-alert gr_gramm gr_inline_cards gr_run_anim Grammar multiReplace" id="4" data-gr-id="4">There's</g> multiple ways to contact me. You can <a href="mailto:ellie@saurich.com?subject=SauriCogs">email me</a>, <a href="https://github.com/elijabesu/SauriCogs/issues">open an issue on my GitHub</a>, you can join <a href="https://discord.gg/GET4DVk">Red - Cog Support</a> and ping me there (Ellie~♡#0001), or just DM me.</p>
 If you have any suggestions to my cogs, feel free to ping me, I'm very open to ideas.
 
 <h2>How to install</h2>
@@ -24,11 +23,11 @@ Click on the cog names to get to my wiki page and learn about them.
 
 | Name | Status | Description | 
 | --- | --- | --- | 
-| [advancedlock](https://github.com/elijabesu/SauriCogs/wiki/Advanced-Lock) | alpha | An advanced version of Lock. You're required to read the wiki page as I do not take any responsibility in it breaking your server. | 
-| [application](https://github.com/elijabesu/SauriCogs/wiki/Application) | alpha | A simple application cog with a 'Staff Applicant' role. **Use `[p]applysetup` first.** | 
-| [economyraffle](https://github.com/elijabesu/SauriCogs/wiki/Economy-Raffle) | alpha | A simple cog that gives a pre-specified amount of credits to a randomly picked user. **Use `[p]economysetup` first.** I suggest using it along with [scheduler](https://github.com/mikeshardmind/SinbadCogs). | 
-| [forwarding](https://github.com/elijabesu/SauriCogs/wiki/Forwarding) | beta | Forward messages to the bot owner, incl. pictures (max one per message). You can also DM someone as the bot with `[p]pm <user_ID> <message>`. |
-| [lock](https://github.com/elijabesu/SauriCogs/wiki/Lock) | alpha | Lock `@everyone` from sending messages. **Use `[p]locksetup` first.** |
-| [mentionable](https://github.com/elijabesu/SauriCogs/wiki/Mentionable) | beta | Makes unmentionable roles mentionable. |
-| [pick](https://github.com/elijabesu/SauriCogs/wiki/Pick) | beta | Pick a random user or a user with a specified role. For the latter, use `[p]pickrole <role>` first. **Output is user ID.** I suggest using it along with [nestedcommands](https://github.com/tmercswims/tmerc-cogs) and [scheduler](https://github.com/mikeshardmind/SinbadCogs). |
-| [suggestion](https://github.com/elijabesu/SauriCogs/wiki/Suggestion) | beta | A simple suggestion box. **Use `[p]suggestsetup` first.** Only admins can approve or reject suggestions. |
+| [advancedlock](http://saurich.com/advanced-lock/) | alpha | An advanced version of Lock. You're required to read the wiki page as I do not take any responsibility in it breaking your server. | 
+| [application](http://saurich.com/application/) | alpha | A simple application cog with a 'Staff Applicant' role. **Use `[p]applysetup` first.** | 
+| [economyraffle](http://saurich.com/economy-raffle/) | alpha | A simple cog that gives a pre-specified amount of credits to a randomly picked user. **Use `[p]economysetup` first.** I suggest using it along with [scheduler](https://github.com/mikeshardmind/SinbadCogs). | 
+| [forwarding](http://saurich.com/forwarding/) | beta | Forward messages to the bot owner, incl. pictures (max one per message). You can also DM someone as the bot with `[p]pm <user_ID> <message>`. |
+| [lock](http://saurich.com/lock/) | alpha | Lock `@everyone` from sending messages. **Use `[p]locksetup` first.** |
+| [mentionable](http://saurich.com/mentionable/) | beta | Makes unmentionable roles mentionable. |
+| [pick](http://saurich.com/pick/) | beta | Pick a random user or a user with a specified role. For the latter, use `[p]pickrole <role>` first. **Output is user ID.** I suggest using it along with [nestedcommands](https://github.com/tmercswims/tmerc-cogs) and [scheduler](https://github.com/mikeshardmind/SinbadCogs). |
+| [suggestion](http://saurich.com/suggestion/) | beta | A simple suggestion box. **Use `[p]suggestsetup` first.** Only admins can approve or reject suggestions. |
