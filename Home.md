@@ -1,6 +1,8 @@
-SauriCogs are cogs made by me for [Red Discord Bot (V3)](https://github.com/Cog-Creators/Red-DiscordBot/).
+[![](https://img.shields.io/badge/SauriCogs-by_elijabesu-ffb8d7.svg?style=popout-square&logo=python&logoColor=ffb8d7)](http://saurich.com/sauricogs/)
 
-[![](https://img.shields.io/badge/SauriCogs-by_elijabesu-ffb8d7.svg?style=popout-square&logo=python&logoColor=ffb8d7)](https://github.com/elijabesu/SauriCogs/wiki/Home)
+[![](https://img.shields.io/github/release/Cog-Creators/Red-DiscordBot.svg?label=Red)](https://github.com/Cog-Creators/Red-DiscordBot) [![](https://img.shields.io/github/license/elijabesu/SauriCogs.svg)](https://github.com/elijabesu/SauriCogs/blob/master/LICENSE) [![](https://img.shields.io/github/repo-size/elijabesu/SauriCogs.svg)](https://github.com/elijabesu/SauriCogs) [![](https://img.shields.io/github/last-commit/elijabesu/SauriCogs.svg)](https://github.com/elijabesu/SauriCogs) [![](https://img.shields.io/github/issues/elijabesu/SauriCogs.svg)](https://github.com/elijabesu/SauriCogs/issues?q=is%3Aopen+is%3Aissue) [![](https://img.shields.io/github/issues-closed/elijabesu/SauriCogs.svg)](https://github.com/elijabesu/SauriCogs/issues?q=is%3Aissue+is%3Aclosed)
+
+SauriCogs are cogs made by me for [Red Discord Bot (V3)](https://github.com/Cog-Creators/Red-DiscordBot/).
 
 <h2>Contact me</h2>
 
